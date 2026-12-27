@@ -53,8 +53,8 @@ mise run check
 `check` は lint、整形確認、テスト、build をまとめて実行します。整形する場合は `mise run format` を使います。
 `bootstrap` は npm 依存（markdownlint、textlint、cspell）と tflint を準備し、再実行できます。
 `check` と `standards:*` のタスクは `.standards/cache/dev-standards` を使います。
-この CLI は Git の管理対象外です。新しい checkout では、lock と同じ版の dev-standards で
-`dev-standards sync` を先に実行して配置します。lint、整形確認、テスト、build は CLI なしでも個別に実行できます。
+この CLI は Git の管理対象外です。新しい checkout では、先に
+`mise run standards:cache-install` を実行し、lock と同じ版を配置します。lint、整形確認、テスト、build は CLI なしでも個別に実行できます。
 `test` は各モジュールを初期化して `mock_provider "google"` でテストします。
 `build` は全スタックを `init -backend=false` で初期化して `validate` します。
 いずれも実 GCP リソースの plan/apply を行いません。
