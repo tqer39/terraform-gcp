@@ -4,7 +4,7 @@ tflint = "0.64.0"
 actionlint = "1.7.12"
 shellcheck = "0.11.0"
 jq = "1.8.2"
-node = "24.21.0"
+node = "26.15.1"
 
 [tasks."repo:bootstrap"]
 description = "ローカル検証の準備"
